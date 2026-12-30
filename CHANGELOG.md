@@ -1,59 +1,61 @@
-# Lista de cambios
+# What is new
+
+[Español](CHANGELOG.es.md)
 
 ## 0.3.0
 
-### Temas
+### Themes
 
-- Los mismos que weterm: Clásico, Nieve, Niebla, Neón, Lavanda, Ocaso, Tierra, Océano y Bosque, o el que toque según el sistema.
-- El personalizado sale de cinco colores. Una paleta copiada en weterm vale aquí.
+- The same ones as weterm: Clásico, Nieve, Niebla, Neón, Lavanda, Ocaso, Tierra, Océano and Bosque, or whichever matches your system.
+- Your own theme comes from five colors. A palette copied from weterm works here.
 
-### Plugins nuevos
+### New plugins
 
-- Mermaid, SVG, Árbol JSON, Tabla CSV, Hexadecimal, Decodificador y Convertir formatos.
-- Pull requests, Servidores remotos (SFTP, FTP y S3), Docker y Kubernetes, y Cliente de APIs.
-- Lenguajes, Más gramáticas y Depurador.
-- Asistente de IA, Ortografía y Notas.
-- Git: grafo con ramas que se arrastran, comparar dos commits, buscar por autor, archivo o código, y reordenar commits.
+- Mermaid, SVG, JSON tree, CSV table, Hex editor, Decoder and Format converter.
+- Pull requests, Remote servers (SFTP, FTP and S3), Docker and Kubernetes, and API client.
+- Languages, More grammars and Debugger.
+- AI assistant, Spelling and Linked notes.
+- Git: a graph with branches you can drag, compare two commits, search by author, file or code, and reorder commits.
 
-### Gestor de plugins
+### Plugin manager
 
-- Cada plugin enseña capturas de cómo funciona.
-- Los plugins pueden añadir vistas, formateadores, lenguajes y formas de abrir archivos.
+- Every plugin has screenshots that show how it works.
+- Plugins can add views, formatters, languages and ways to open files.
 
-### Más claro
+### Clearer
 
-- Los archivos binarios ya no se abren como texto sin avisar.
-- Lo que habla con la red va en un programa aparte, que solo se descarga si un plugin lo necesita.
+- Binary files no longer open as text without a warning.
+- Everything that talks to the network lives in a separate program, downloaded only if a plugin needs it.
 
 ## 0.2.0
 
 ### Editor
 
-- Paleta de comandos, e Ir a cualquier cosa: archivos, funciones, líneas y texto.
-- Tree-sitter: colores más precisos y selección de la función, la clase o el contenido de las llaves.
-- Marcar líneas con una expresión regular para copiarlas, invertirlas o borrarlas en bloque.
-- Macros que también graban búsquedas y reemplazos.
-- Marcas de colores para seguir palabras e identificadores.
-- Comparador de archivos con el motor de VS Code.
-- Sugerencias inteligentes para JavaScript, TypeScript, Python, HTML, CSS y JSON.
+- Command palette, and Go to anything: files, functions, lines and text.
+- Tree-sitter: more precise colors, and selection of the function, the class or the contents of the braces.
+- Mark lines with a regular expression to copy, invert or delete them all together.
+- Macros that also record searches and replacements.
+- Color marks to follow words and identifiers.
+- File comparison with the VS Code engine.
+- Smart suggestions for JavaScript, TypeScript, Python, HTML, CSS and JSON.
 
 ### Plugins
 
-- Gestor para buscar, instalar varios, actualizar o instalar desde un ZIP.
-- Git, Tareas, Registros, Contador de palabras, Insertar y Tablas.
+- A manager to search, install several at once, update or install from a ZIP.
+- Git, Tasks, Logs, Word count, Insert and Tables.
 
-### Ajustes
+### Settings
 
-- Pantalla de preferencias con buscador y editor de atajos.
-- Todo en un archivo junto al programa, que se exporta e importa.
-- «Editar con WetNotes» en el botón derecho de Windows.
+- A preferences screen with search and a shortcut editor.
+- Everything in one file next to the program, which you can export and import.
+- "Edit with WetNotes" in the Windows right-click menu.
 
 ## 0.1.0
 
-### Primera versión
+### First version
 
-- Las pestañas vuelven al abrir, también lo que no se había guardado.
-- Grupos de pestañas y archivo para recuperarlas.
-- Los lenguajes de Notepad++, con detección automática.
-- Edición de varias líneas a la vez, herramientas de líneas, hashes y codificaciones.
-- Vista previa de Markdown y HTML, y editor visual.
+- Tabs come back when you reopen it, including what you had not saved.
+- Tab groups, and an archive to bring them back.
+- The Notepad++ languages, detected automatically.
+- Editing several lines at once, line tools, hashes and encodings.
+- Markdown and HTML preview, and a visual editor.

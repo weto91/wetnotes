@@ -4,68 +4,68 @@
 
 # WetNotes
 
-**Un editor de texto y código rápido, que no pierde nada de lo que escribes.**
+**A fast text and code editor that never loses what you write.**
 
-Notas, código, datos y registros en una sola ventana.<br>
-Para Windows.
+Notes, code, data and logs in one window.<br>
+For Windows. The interface is in Spanish for now.
 
-[![Versión](https://img.shields.io/github/v/release/weto91/wetnotes?label=versi%C3%B3n&color=2f6690)](https://github.com/weto91/wetnotes/releases/latest)
-[![Descargas](https://img.shields.io/github/downloads/weto91/wetnotes/total?label=descargas&color=2f6690)](https://github.com/weto91/wetnotes/releases)
+[![Version](https://img.shields.io/github/v/release/weto91/wetnotes?label=version&color=2f6690)](https://github.com/weto91/wetnotes/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/weto91/wetnotes/total?label=downloads&color=2f6690)](https://github.com/weto91/wetnotes/releases)
 
-[**Descargar**](#descargar) · [Qué hace](#qué-hace) · [Plugins](#plugins) · [Qué hay de nuevo](CHANGELOG.md)
+[**Download**](#download) · [What it does](#what-it-does) · [Plugins](#plugins) · [What is new](CHANGELOG.md) · [Español](README.es.md)
 
-<img src="imagenes/markdown.webp" alt="WetNotes con una nota en Markdown a la izquierda y su vista previa, con un diagrama, a la derecha">
+<img src="imagenes/markdown.webp" alt="WetNotes with a Markdown note on the left and its preview, with a diagram, on the right">
 
 </div>
 
-## Descargar
+## Download
 
-| Windows 10 y 11 | |
+| Windows 10 and 11 | |
 |---|---|
-| **Con instalador** | [wetnotes-windows-setup.exe](https://github.com/weto91/wetnotes/releases/latest/download/wetnotes-windows-setup.exe) |
-| **Sin instalar nada** | [wetnotes-windows-portable.exe](https://github.com/weto91/wetnotes/releases/latest/download/wetnotes-windows-portable.exe) |
+| **With an installer** | [wetnotes-windows-setup.exe](https://github.com/weto91/wetnotes/releases/latest/download/wetnotes-windows-setup.exe) |
+| **Nothing to install** | [wetnotes-windows-portable.exe](https://github.com/weto91/wetnotes/releases/latest/download/wetnotes-windows-portable.exe) |
 
-El instalador no pide permisos de administrador. Todas las versiones, con sus sumas de comprobación, están en [Releases](https://github.com/weto91/wetnotes/releases).
+The installer doesn't ask for administrator rights. Every version, with its checksums, is in [Releases](https://github.com/weto91/wetnotes/releases).
 
-### La primera vez que lo abras
+### The first time you open it
 
-WetNotes no lleva una firma de pago, así que Windows avisa de que no conoce al autor: pulsa «Más información» y luego «Ejecutar de todas formas».
+WetNotes doesn't have a paid signature, so Windows warns about an unknown publisher: click "More info" and then "Run anyway".
 
-## Qué hace
+## What it does
 
-- **No pierdes nada.** Lo que tengas abierto, también sin guardar, sigue ahí al volver.
-- **Pestañas en grupos** con nombre y color, que puedes archivar y recuperar.
-- **Ir a cualquier cosa** (`Ctrl+P`): archivos, funciones, líneas y texto en el mismo cuadro.
-- **Varios cursores**, selección en columna, macros y herramientas de líneas.
-- **Sugerencias, errores e ir a la definición** en TypeScript, JavaScript, HTML, CSS, JSON y Python, sin instalar nada aparte.
-- **Comparar** dos archivos lado a lado y pasar cambios de uno a otro.
-- **Buscar con expresiones regulares**, marcar líneas enteras y seguir palabras con colores.
-- **Vista previa** de Markdown y HTML, con editor visual.
-- **Nueve temas** y uno con tus colores. Son los mismos que los de [weterm](https://github.com/weto91/weterm-terminal).
+- **You lose nothing.** Whatever you had open, saved or not, is still there when you come back.
+- **Tabs in groups** with a name and a color, which you can archive and bring back.
+- **Go to anything** (`Ctrl+P`): files, functions, lines and text in the same box.
+- **Multiple cursors**, column selection, macros and line tools.
+- **Suggestions, errors and go to definition** in TypeScript, JavaScript, HTML, CSS, JSON and Python, with nothing else to install.
+- **Compare** two files side by side and move changes from one to the other.
+- **Search with regular expressions**, mark whole lines and follow words with colors.
+- **Preview** for Markdown and HTML, with a visual editor.
+- **Nine themes**, plus one with your own colors. They are the same ones as in [weterm](https://github.com/weto91/weterm-terminal).
 
 ## Plugins
 
-`Ctrl+Mayús+X` abre el gestor. Cada plugin enseña capturas de cómo funciona, y se instalan varios a la vez.
+`Ctrl+Shift+X` opens the plugin manager. Every plugin has screenshots that show how it works, and you can install several at once.
 
 | | |
 |---|---|
-| <img src="imagenes/git.webp" alt="El historial de Git con sus ramas"> | <img src="imagenes/api.webp" alt="El cliente de APIs con una respuesta"> |
-| **Git**, con el historial de ramas, y **Pull requests** de GitHub | **Cliente de APIs**: REST, GraphQL, WebSocket y gRPC |
-| <img src="imagenes/csv.webp" alt="Una tabla CSV filtrada"> | <img src="imagenes/depurador.webp" alt="El depurador parado en una línea"> |
-| **Tabla CSV**, con filtros y orden por columnas | **Depurador** paso a paso |
+| <img src="imagenes/git.webp" alt="Git history with its branches"> | <img src="imagenes/api.webp" alt="The API client with a response"> |
+| **Git**, with a branch graph, and GitHub **pull requests** | **API client**: REST, GraphQL, WebSocket and gRPC |
+| <img src="imagenes/csv.webp" alt="A filtered CSV table"> | <img src="imagenes/depurador.webp" alt="The debugger stopped at a line"> |
+| **CSV table**, with filters and sorting by column | Step-by-step **debugger** |
 
-También hay diagramas Mermaid, SVG, árbol de JSON y YAML, editor hexadecimal, conversión de formatos, SFTP, FTP y S3, Docker y Kubernetes, ortografía, notas enlazadas y un asistente de IA que funciona con el modelo que elijas. El catálogo completo y la guía para crear los tuyos están en [wetnotes-plugins](https://github.com/weto91/wetnotes-plugins).
+There are also Mermaid diagrams, SVG, a JSON and YAML tree, a hex editor, format conversion, SFTP, FTP and S3, Docker and Kubernetes, spell checking, linked notes and an AI assistant that works with the model you choose. The full catalog, and the guide to write your own, are in [wetnotes-plugins](https://github.com/weto91/wetnotes-plugins) (in Spanish).
 
-## Tus datos son tuyos
+## Your data is yours
 
-Sin cuenta y sin telemetría. Lo único que WetNotes consulta por su cuenta en internet es si hay versiones nuevas de los plugins, y se puede apagar en Preferencias. Los plugins que usan la red solo hablan con los servicios que tú configures.
+No account and no telemetry. The only thing WetNotes checks online on its own is whether plugins have new versions, and you can turn that off in Preferences. Plugins that use the network only talk to the services you set up.
 
-## ¿Algo falla, o falta?
+## Something broken or missing?
 
-[Cuéntalo aquí](https://github.com/weto91/wetnotes/issues/new). Di tu versión (*Acerca de*) y qué estabas haciendo. No pongas contraseñas ni datos privados.
+[Tell me here](https://github.com/weto91/wetnotes/issues/new), in English or Spanish. Include your version (*Acerca de*) and what you were doing. Leave out passwords and private data.
 
-En este repositorio están las descargas, esta documentación y las incidencias, no el código. Las licencias de los componentes que lleva dentro están en [THIRD-PARTY.txt](THIRD-PARTY.txt).
+This repository holds the downloads, this documentation and the issues, not the code. The licenses of the components inside WetNotes are in [THIRD-PARTY.txt](THIRD-PARTY.txt).
 
-## Autor
+## Author
 
 Álvaro Rubio Adán, [github.com/weto91](https://github.com/weto91)
