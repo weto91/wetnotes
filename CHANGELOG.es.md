@@ -2,6 +2,17 @@
 
 [English](CHANGELOG.md)
 
+## 0.4.1
+
+### Nuevo icono
+
+- La W de WetNotes, con el boli que la escribe. Se ve igual de grande que los demás en el menú del botón derecho.
+
+### Licencia
+
+- WetNotes tiene licencia: MIT con autoría a la vista, la misma que weterm.
+- La lista de licencias de los componentes incluye también las gramáticas que colorean el código.
+
 ## 0.4.0
 
 ### No se pierde nada

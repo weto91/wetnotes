@@ -2,6 +2,17 @@
 
 [Español](CHANGELOG.es.md)
 
+## 0.4.1
+
+### New icon
+
+- The W of WetNotes, with the pen that writes it. It looks as big as the others in the right-click menu.
+
+### License
+
+- WetNotes has a license: MIT with visible attribution, the same as weterm.
+- The list of component licenses now includes the grammars that color the code.
+
 ## 0.4.0
 
 ### Nothing gets lost
