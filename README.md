@@ -66,6 +66,10 @@ No account and no telemetry. The only thing WetNotes checks online on its own is
 
 This repository holds the downloads, this documentation and the issues, not the code. The licenses of the components inside WetNotes are in [THIRD-PARTY.txt](THIRD-PARTY.txt).
 
+## License
+
+[MIT with visible attribution](LICENSE): use it, change it and share it for anything, also to sell it. If you put it, or part of it, in another application, that application must show its users my name, **Álvaro Rubio Adán**, and a link to this repository.
+
 ## Author
 
 Álvaro Rubio Adán, [github.com/weto91](https://github.com/weto91)

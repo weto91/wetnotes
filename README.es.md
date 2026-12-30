@@ -66,6 +66,10 @@ Sin cuenta y sin telemetría. Lo único que WetNotes consulta por su cuenta en i
 
 En este repositorio están las descargas, esta documentación y las incidencias, no el código. Las licencias de los componentes que lleva dentro están en [THIRD-PARTY.txt](THIRD-PARTY.txt).
 
+## Licencia
+
+[MIT con autoría a la vista](LICENSE): úsalo, cámbialo y compártelo para lo que quieras, también para venderlo. Si lo metes, entero o en parte, en otra aplicación, esa aplicación tiene que enseñar mi nombre, **Álvaro Rubio Adán**, y un enlace a este repositorio.
+
 ## Autor
 
 Álvaro Rubio Adán, [github.com/weto91](https://github.com/weto91)
