@@ -2,6 +2,37 @@
 
 [Español](CHANGELOG.es.md)
 
+## 0.4.0
+
+### Nothing gets lost
+
+- What you type while a file is being saved no longer counts as saved.
+- The hex editor and the file comparison ask before closing with changes, however you close them.
+- The last thing you type in the visual editor is always included when you save.
+- If "Save as" fails, the tab keeps its previous file.
+
+### Safer
+
+- Before running anything that comes inside a folder (its ESLint, its Git configuration…), WetNotes asks whether you trust it.
+- Lua plugins can no longer bring programs or styles, which got around their isolation.
+- The API client no longer leaves keys from headers, parameters and forms in the settings file, and removes any that were there.
+- Links in code help and in the preview open in your browser.
+
+### More reliable
+
+- The file comparison follows changes to the document while you have it open.
+- Docker and Kubernetes, Linked notes and Pull requests always show the last thing you asked for.
+- The debugger console no longer breaks accented letters.
+- Fixes from linters and spelling also show up in "Quick fixes".
+
+### New icon
+
+- A sheet with something typed and something written by hand, from the same family as weterm.
+
+### Plugins
+
+- Before each release, the plugins you already have are checked against it.
+
 ## 0.3.0
 
 ### Themes

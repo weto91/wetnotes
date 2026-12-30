@@ -2,6 +2,37 @@
 
 [English](CHANGELOG.md)
 
+## 0.4.0
+
+### No se pierde nada
+
+- Lo que escribes mientras se guarda un archivo ya no se da por guardado.
+- El hexadecimal y el comparador preguntan antes de cerrarse con cambios, se cierren como se cierren.
+- Lo último que escribes en el editor visual entra siempre al guardar.
+- Si «Guardar como» falla, la pestaña se queda con su archivo de antes.
+
+### Más seguro
+
+- Antes de ejecutar algo que venga en una carpeta (su ESLint, su configuración de Git…), WetNotes pregunta si confías en ella.
+- Los plugins en Lua ya no pueden traer programas ni estilos, que se saltaban su aislamiento.
+- El cliente de APIs no deja en el archivo de ajustes las claves de cabeceras, parámetros y formularios, y saca las que hubiera.
+- Los enlaces de la ayuda del código y de la vista previa se abren en el navegador.
+
+### Más fiable
+
+- El comparador sigue los cambios del documento mientras lo tienes delante.
+- Docker y Kubernetes, Notas y Pull requests enseñan siempre lo último que has pedido.
+- La consola del depurador ya no rompe letras con tilde.
+- Los arreglos de los analizadores y de ortografía salen también en «Arreglos rápidos».
+
+### Nuevo icono
+
+- Una hoja con algo tecleado y algo escrito a mano, de la familia de weterm.
+
+### Plugins
+
+- Antes de publicar una versión se comprueba que sirve a los plugins que ya tienes.
+
 ## 0.3.0
 
 ### Temas
