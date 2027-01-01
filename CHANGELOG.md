@@ -2,6 +2,32 @@
 
 [Español](CHANGELOG.es.md)
 
+## 0.6.0
+
+### Document map
+
+- What you search for and the words you mark show up in color on the map too.
+
+### AI assistant
+
+- Ask it in the chat to change the file: it shows you the changes and applies them only if you accept.
+- It always replies in the language you write in.
+- The instructions the model reads can be edited.
+- The list of models is shown in full and filters as you type. If a model fails, you see the reason the service gives.
+
+### Git
+
+- GitHub pull requests are in the Git panel. The separate plugin is no longer needed.
+
+### Remote servers
+
+- Move through the folders with “.” and “..”, or go to a path.
+- Your weterm servers are in the list and open in its explorer.
+
+### Tasks
+
+- Add a line or a selection from the right-click menu or the panel, and remove them, without touching the document.
+
 ## 0.5.0
 
 ### In English and Spanish

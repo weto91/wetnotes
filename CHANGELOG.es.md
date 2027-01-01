@@ -2,6 +2,32 @@
 
 [English](CHANGELOG.md)
 
+## 0.6.0
+
+### Mapa del documento
+
+- Lo que buscas y las palabras marcadas se ven en color, también en el mapa.
+
+### Asistente de IA
+
+- Pídele en el chat que cambie el archivo: te enseña los cambios y los aplica solo si aceptas.
+- Responde siempre en el idioma en que le escribes.
+- Las instrucciones que lee el modelo se pueden editar.
+- La lista de modelos se ve entera y se filtra al escribir. Si un modelo falla, se ve el motivo que da el servicio.
+
+### Git
+
+- Los pull requests de GitHub están en el panel de Git. El plugin aparte ya no hace falta.
+
+### Servidores remotos
+
+- Con «.» y «..» se recorren las carpetas, y se puede ir a una ruta.
+- Tus servidores de weterm salen en la lista y se abren en su explorador.
+
+### Tareas
+
+- Añade una línea o una selección con el botón derecho o desde el panel, y quítalas, sin tocar el documento.
+
 ## 0.5.0
 
 ### En inglés y en español
