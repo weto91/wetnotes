@@ -2,6 +2,17 @@
 
 [English](CHANGELOG.md)
 
+## 0.5.0
+
+### En inglés y en español
+
+- WetNotes usa el idioma de Windows. Se cambia en Preferencias › Aspecto.
+- Los plugins también están en los dos idiomas.
+
+### Microsoft Store
+
+- WetNotes está preparado para instalarse desde la Store.
+
 ## 0.4.1
 
 ### Nuevo icono

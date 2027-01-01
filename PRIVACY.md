@@ -16,7 +16,7 @@ You can delete any of it in WetNotes, and the keys also in the Windows *Credenti
 
 ## Who it connects to
 
-- **GitHub,** to show you the plugin catalog, download the ones you install and see whether they have new versions, twice a day at most. You can turn that check off in *Preferencias › Lateral y plugins*. It sends nothing about you, although GitHub sees your IP address, as with any visit.
+- **GitHub,** to show you the plugin catalog, download the ones you install and see whether they have new versions, twice a day at most. You can turn that check off in *Preferences › Sidebar and plugins*. It sends nothing about you, although GitHub sees your IP address, as with any visit.
 - **The official downloads of other programs, on GitHub, npm or PyPI,** only if you ask it to install Git, a language server, a debugger or another tool for your code.
 - **The sites named in your documents,** only if you open the preview of one that uses images or styles from the internet.
 - **The services you set up in a plugin:** your servers, your APIs, GitHub for pull requests or the AI model you choose. The AI assistant sends that model what you ask and the text it works with, and nothing if you don't use it. What each service does with what it receives depends on its own policy.

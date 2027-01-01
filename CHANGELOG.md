@@ -2,6 +2,17 @@
 
 [Español](CHANGELOG.es.md)
 
+## 0.5.0
+
+### In English and Spanish
+
+- WetNotes uses the language of Windows. Change it in Preferences › Appearance.
+- The plugins are in both languages too.
+
+### Microsoft Store
+
+- WetNotes is ready to be installed from the Store.
+
 ## 0.4.1
 
 ### New icon
@@ -48,7 +59,7 @@
 
 ### Themes
 
-- The same ones as weterm: Clásico, Nieve, Niebla, Neón, Lavanda, Ocaso, Tierra, Océano and Bosque, or whichever matches your system.
+- The same ones as weterm: Classic, Snow, Mist, Neon, Lavender, Sunset, Earth, Ocean and Forest, or whichever matches your system.
 - Your own theme comes from five colors. A palette copied from weterm works here.
 
 ### New plugins

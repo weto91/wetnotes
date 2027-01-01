@@ -7,14 +7,14 @@
 **A fast text and code editor that never loses what you write.**
 
 Notes, code, data and logs in one window.<br>
-For Windows. The interface is in Spanish for now.
+For Windows, in English and Spanish.
 
 [![Version](https://img.shields.io/github/v/release/weto91/wetnotes?label=version&color=2f6690)](https://github.com/weto91/wetnotes/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/weto91/wetnotes/total?label=downloads&color=2f6690)](https://github.com/weto91/wetnotes/releases)
 
 [**Download**](#download) · [What it does](#what-it-does) · [Plugins](#plugins) · [What is new](CHANGELOG.md) · [Español](README.es.md)
 
-<img src="imagenes/markdown.webp" alt="WetNotes with a Markdown note on the left and its preview, with a diagram, on the right">
+<img src="imagenes/en/markdown.webp" alt="WetNotes with a Markdown note on the left and its preview, with a diagram, on the right">
 
 </div>
 
@@ -49,12 +49,12 @@ WetNotes doesn't have a paid signature, so Windows warns about an unknown publis
 
 | | |
 |---|---|
-| <img src="imagenes/git.webp" alt="Git history with its branches"> | <img src="imagenes/api.webp" alt="The API client with a response"> |
+| <img src="imagenes/en/git.webp" alt="Git history with its branches"> | <img src="imagenes/en/api.webp" alt="The API client with a response"> |
 | **Git**, with a branch graph, and GitHub **pull requests** | **API client**: REST, GraphQL, WebSocket and gRPC |
-| <img src="imagenes/csv.webp" alt="A filtered CSV table"> | <img src="imagenes/depurador.webp" alt="The debugger stopped at a line"> |
+| <img src="imagenes/en/csv.webp" alt="A filtered CSV table"> | <img src="imagenes/en/debugger.webp" alt="The debugger stopped at a line"> |
 | **CSV table**, with filters and sorting by column | Step-by-step **debugger** |
 
-There are also Mermaid diagrams, SVG, a JSON and YAML tree, a hex editor, format conversion, SFTP, FTP and S3, Docker and Kubernetes, spell checking, linked notes and an AI assistant that works with the model you choose. The full catalog, and the guide to write your own, are in [wetnotes-plugins](https://github.com/weto91/wetnotes-plugins) (in Spanish).
+There are also Mermaid diagrams, SVG, a JSON and YAML tree, a hex editor, format conversion, SFTP, FTP and S3, Docker and Kubernetes, spell checking, linked notes and an AI assistant that works with the model you choose. The full catalog, and the guide to write your own (in Spanish), are in [wetnotes-plugins](https://github.com/weto91/wetnotes-plugins).
 
 ## Your data is yours
 
@@ -62,7 +62,7 @@ No account and no telemetry. The only thing WetNotes checks online on its own is
 
 ## Something broken or missing?
 
-[Tell me here](https://github.com/weto91/wetnotes/issues/new), in English or Spanish. Include your version (*Acerca de*) and what you were doing. Leave out passwords and private data.
+[Tell me here](https://github.com/weto91/wetnotes/issues/new), in English or Spanish. Include your version (*Tools › About WetNotes*) and what you were doing. Leave out passwords and private data.
 
 This repository holds the downloads, this documentation and the issues, not the code. The licenses of the components inside WetNotes are in [THIRD-PARTY.txt](THIRD-PARTY.txt).
 

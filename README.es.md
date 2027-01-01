@@ -7,7 +7,7 @@
 **Un editor de texto y código rápido, que no pierde nada de lo que escribes.**
 
 Notas, código, datos y registros en una sola ventana.<br>
-Para Windows.
+Para Windows, en español y en inglés.
 
 [![Versión](https://img.shields.io/github/v/release/weto91/wetnotes?label=versi%C3%B3n&color=2f6690)](https://github.com/weto91/wetnotes/releases/latest)
 [![Descargas](https://img.shields.io/github/downloads/weto91/wetnotes/total?label=descargas&color=2f6690)](https://github.com/weto91/wetnotes/releases)
