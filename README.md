@@ -58,7 +58,7 @@ There are also Mermaid diagrams, SVG, a JSON and YAML tree, a hex editor, format
 
 ## Your data is yours
 
-No account and no telemetry. The only thing WetNotes checks online on its own is whether plugins have new versions, and you can turn that off in Preferences. Plugins that use the network only talk to the services you set up.
+No account and no telemetry. The only thing WetNotes checks online on its own is whether plugins have new versions, and you can turn that off in Preferences. Plugins that use the network only talk to the services you set up. The [privacy policy](PRIVACY.md) has the details.
 
 ## Something broken or missing?
 

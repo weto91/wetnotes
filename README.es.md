@@ -58,7 +58,7 @@ También hay diagramas Mermaid, SVG, árbol de JSON y YAML, editor hexadecimal, 
 
 ## Tus datos son tuyos
 
-Sin cuenta y sin telemetría. Lo único que WetNotes consulta por su cuenta en internet es si hay versiones nuevas de los plugins, y se puede apagar en Preferencias. Los plugins que usan la red solo hablan con los servicios que tú configures.
+Sin cuenta y sin telemetría. Lo único que WetNotes consulta por su cuenta en internet es si hay versiones nuevas de los plugins, y se puede apagar en Preferencias. Los plugins que usan la red solo hablan con los servicios que tú configures. El detalle está en la [política de privacidad](PRIVACY.es.md).
 
 ## ¿Algo falla, o falta?
 
