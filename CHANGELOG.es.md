@@ -2,6 +2,17 @@
 
 [English](CHANGELOG.md)
 
+## 0.7.0
+
+### Buscador
+
+- Se mueve cogiéndolo por su cabecera, también fuera de WetNotes, en su propia ventana. Se queda donde lo dejes.
+- Con doble clic en la cabecera vuelve a su sitio.
+
+### Plugins
+
+- Al apagar y encender Git, el plugin antiguo de pull requests ya no sale dos veces.
+
 ## 0.6.0
 
 ### Mapa del documento

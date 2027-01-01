@@ -2,6 +2,17 @@
 
 [Español](CHANGELOG.es.md)
 
+## 0.7.0
+
+### Search box
+
+- Move it by its header, even outside WetNotes, in its own window. It stays where you leave it.
+- Double-click its header to send it back to its place.
+
+### Plugins
+
+- Turning Git off and on no longer shows the old pull requests plugin twice.
+
 ## 0.6.0
 
 ### Document map
