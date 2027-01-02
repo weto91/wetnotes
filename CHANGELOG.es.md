@@ -2,6 +2,19 @@
 
 [English](CHANGELOG.md)
 
+## 0.8.0
+
+### Servidores de lenguaje
+
+- Go, PHP y Bash van incluidos, sin instalar nada: sugerencias, ayuda, errores, ir a la definición, usos y renombrar.
+- Go comprueba los tipos, importa lo que falta y da formato. Bash también da formato. PHP dice dónde falta un punto y coma.
+
+### Arreglos
+
+- Con la palabra ya escrita entera, Intro salta de línea en vez de aceptar la sugerencia.
+- Todos los iconos enseñan su descripción al dejar el ratón encima. En Windows, muchos no lo hacían.
+- Con la ventana estrecha, los botones de minimizar, maximizar y cerrar siguen a la vista.
+
 ## 0.7.0
 
 ### Buscador

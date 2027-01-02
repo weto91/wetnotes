@@ -37,7 +37,7 @@ WetNotes doesn't have a paid signature, so Windows warns about an unknown publis
 - **Tabs in groups** with a name and a color, which you can archive and bring back.
 - **Go to anything** (`Ctrl+P`): files, functions, lines and text in the same box.
 - **Multiple cursors**, column selection, macros and line tools.
-- **Suggestions, errors and go to definition** in TypeScript, JavaScript, HTML, CSS, JSON and Python, with nothing else to install.
+- **Suggestions, errors and go to definition** in TypeScript, JavaScript, Python, PHP, Go, Bash, HTML, CSS and JSON, with nothing else to install.
 - **Compare** two files side by side and move changes from one to the other.
 - **Search with regular expressions**, mark whole lines and follow words with colors.
 - **Preview** for Markdown and HTML, with a visual editor.

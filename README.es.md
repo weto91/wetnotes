@@ -37,7 +37,7 @@ WetNotes no lleva una firma de pago, así que Windows avisa de que no conoce al 
 - **Pestañas en grupos** con nombre y color, que puedes archivar y recuperar.
 - **Ir a cualquier cosa** (`Ctrl+P`): archivos, funciones, líneas y texto en el mismo cuadro.
 - **Varios cursores**, selección en columna, macros y herramientas de líneas.
-- **Sugerencias, errores e ir a la definición** en TypeScript, JavaScript, HTML, CSS, JSON y Python, sin instalar nada aparte.
+- **Sugerencias, errores e ir a la definición** en TypeScript, JavaScript, Python, PHP, Go, Bash, HTML, CSS y JSON, sin instalar nada aparte.
 - **Comparar** dos archivos lado a lado y pasar cambios de uno a otro.
 - **Buscar con expresiones regulares**, marcar líneas enteras y seguir palabras con colores.
 - **Vista previa** de Markdown y HTML, con editor visual.

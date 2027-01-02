@@ -2,6 +2,19 @@
 
 [Español](CHANGELOG.es.md)
 
+## 0.8.0
+
+### Language servers
+
+- Go, PHP and Bash are built in, with nothing to install: suggestions, help, errors, go to definition, usages and renaming.
+- Go checks types, imports what is missing and formats. Bash formats too. PHP says where a semicolon is missing.
+
+### Fixes
+
+- When the word is already complete, Enter breaks the line instead of accepting the suggestion.
+- Every icon shows its description when you rest the mouse on it. On Windows, many did not.
+- With a narrow window, the minimize, maximize and close buttons stay in sight.
+
 ## 0.7.0
 
 ### Search box
